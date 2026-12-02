@@ -1,0 +1,17 @@
+{
+ "corpus": "sy/national/acts",
+ "path": "syria/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "People's Assembly of the Syrian Arab Republic (parliament.gov.sy)",
+ "name": "Syria",
+ "code": "SY",
+ "language": "ar",
+ "coverage": "1 acts, 1 dated versions from 2012-02-27 to 2012-02-27; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2012-02-27",
+ "record_to": "2026-10-28",
+ "checked_on": "2026-10-28",
+ "record_note": "Publisher: People's Assembly of the Syrian Arab Republic (parliament.gov.sy).",
+ "in_force_trailer": "In-force"
+}
