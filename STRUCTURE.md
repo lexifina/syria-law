@@ -19,7 +19,7 @@ No folder holds more than 1,000 entries.
   1970-01-01 and the real day starts the subject.
 - Trailers on every commit: `Kind:` (law, legislative-decree, decree, layout, documentation), `In-force:`,
   `In-force-basis:` (the clause and field the day comes from) and `Source:`.
-- An instrument whose in-force day cannot be read is held, not committed.
+- An instrument without an in-force clause (most acts since the 2000s end with "يُنشر هذا القانون في الجريدة الرسمية" only) is dated by its issue day: the signature line ("دمشق في ... الموافق لـ ..."), else the database field التاريخ-ميلادي; `In-force-basis:` says so. An instrument in force a period after publication, or one with no text (a scan only), is held, not committed.
 
 ## Court decisions
 
