@@ -103,3 +103,5 @@ no amendment under Article 50 and no permanent constitution found up to 10 Decem
 | المادة ٥٢ | [art-052.md](art-052.md) |
 | المادة ٥٣ | [art-053.md](art-053.md) |
 | رئيس الجمهورية العربية السورية | [signature.md](signature.md) |
+
+- [notes.json](notes.json): the UN human-rights instruments Syria has ratified or acceded to (Art. 12 (2) makes the rights in ratified human-rights treaties an integral part of the Declaration), from the OHCHR ratification status page; written by tools/constitution/ohchr_ratified.py.
